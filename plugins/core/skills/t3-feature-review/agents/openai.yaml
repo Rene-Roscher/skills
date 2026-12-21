@@ -1,0 +1,4 @@
+interface:
+  display_name: "T3 Feature Review"
+  short_description: "Choose senior reviewers, then test their claims"
+  default_prompt: "Use $t3-feature-review to review this feature. Ask which available T3 models I want before delegating."

@@ -3,6 +3,14 @@
 All notable changes to the `core` plugin are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## 0.2.0 - Unreleased
+
+### Added
+
+- `t3-feature-review` offers a choice of reviewers in T3 Code before spending a model call.
+  The implementing agent prepares a short brief, asks for failure cases, gets a second opinion
+  against the code and tests each material claim. The user can also choose a solo review.
+
 ## 0.1.0 - Unreleased
 
 ### Added
