@@ -44,7 +44,10 @@
 ### Model tier
 - If this session does not run on the strong or top tier (for Claude: Opus or Fable class), or you
   cannot tell, load `core:know-your-limits` before the first step and follow it for the whole task.
-- Work handed to another model goes through `core:executor-spec`: the author decides everything in
+- In a parent T3 Code session, use `core:t3-feature-review` when the user asks for a feature review.
+  Offer a choice of available models or a solo review once. Honor an explicit choice. Wait for
+  opt-in before delegating. Skip status questions and requests to run tests only.
+- Implementation handed to another model goes through `core:executor-spec`: the author decides everything in
   docs/handoff/[spec-id]/SPEC.md, and an executor of such a spec follows its Executor rules and asks
   instead of guessing.
 
